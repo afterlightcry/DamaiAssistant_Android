@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">大麦助手</string>
+    <string name="accessibility_description">在用户明确启用监控后，识别大麦页面的购票入口并执行一次点击。</string>
+</resources>
